@@ -1,3 +1,4 @@
+"""Famous last words: five words of confidence, spoken seconds before the pager goes off."""
 import os
 
 LINE = "It's just a config change."
